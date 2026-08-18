@@ -1,0 +1,21 @@
+
+{
+  "blog": {
+    "bloqueios": {
+      "url": "https://res.cloudinary.com/depg677hc/image/upload/v1778549654/ChatGPT_Image_9_de_mai._de_2026_10_11_35_trlaxt.png",
+      "hint": "personal image"
+    },
+    "vantagens": {
+      "url": "https://res.cloudinary.com/depg677hc/image/upload/v1778549655/ChatGPT_Image_9_de_mai._de_2026_10_19_21_eqlt4x.png",
+      "hint": "privacy security"
+    },
+    "comparativo": {
+      "url": "https://res.cloudinary.com/depg677hc/image/upload/v1778549660/ChatGPT_Image_9_de_mai._de_2026_10_23_34_gggawh.png",
+      "hint": "software humanization"
+    },
+    "marketing": {
+      "url": "https://res.cloudinary.com/depg677hc/image/upload/v1778549660/ChatGPT_Image_9_de_mai._de_2026_10_27_46_v3l1qp.png",
+      "hint": "social media"
+    }
+  }
+}

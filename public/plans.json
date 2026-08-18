@@ -1,0 +1,61 @@
+
+{
+  "mensal": {
+    "id": "mensal_plan",
+    "name": "Mensal",
+    "description": "Acesso por 30 dias",
+    "price": 97.99,
+    "currency": "BRL",
+    "features": [
+      "Acesso por 30 dias",
+      "Envio de mensagens ilimitadas",
+      "Geração de Relatório",
+      "Funcionalidades Básicas"
+    ]
+  },
+  "trimestral": {
+    "id": "trimestral_plan",
+    "name": "Trimestral",
+    "description": "Acesso por 90 dias",
+    "price": 247.99,
+    "currency": "BRL",
+    "features": [
+      "Acesso por 90 dias",
+      "Envio de mensagens ilimitadas",
+      "Geração de Relatório",
+      "Funcionalidades Básicas"
+    ]
+  },
+  "semestral": {
+    "id": "semestral_plan",
+    "name": "Semestral",
+    "description": "Acesso por 180 dias",
+    "price": 437.99,
+    "currency": "BRL",
+    "features": [
+      "Acesso por 180 dias",
+      "Envio de mensagens ilimitadas",
+      "Geração de Relatório",
+      "Funcionalidades Básicas"
+    ]
+  },
+  "anual": {
+    "id": "anual_plan",
+    "name": "Anual",
+    "description": "Acesso por 365 dias",
+    "price": 697.99,
+    "currency": "BRL",
+    "features": [
+      "Acesso por 365 dias",
+      "Envio de mensagens ilimitadas",
+      "Geração de Relatório",
+      "Funcionalidades Básicas"
+    ]
+  },
+  "conta": 25.99,
+  "maquina": 59.99,
+  "desconto-conta": 5,
+  "desconto-maquina": 15,
+  "link-pagina": "https://autozapplus.com.br",
+  "versao-termos": "2.1"
+}
